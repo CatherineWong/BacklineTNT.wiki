@@ -6,7 +6,7 @@
    - Run ``bundle update`` and ``bundle install`` again: we can run this whenever we make changes to the Gemfile (which manages the imported libraries)
 
 ### Running the app:
-- In the command line, from the BacklineTNT/backlinetnt directory, you can run "rails server", and then go to "http://localhost:3000/" and see the application page.
+- In the command line, from the BacklineTNT/backlinetnt directory, you can run ``rails server``, and then go to "http://localhost:3000/" and see the application page.
 
 ### JetBrains RubyMine IDE:
   - While you can use SublimeText or any other text editor, it can be nice to use a dedicated, Ruby on Rails specific IDE. [RubyMine] (https://www.jetbrains.com/ruby/download/) is free with a student account, which you can create [here] (https://www.jetbrains.com/shop/eform/students). Make sure to download the correct RubyMine version if you have Yosemite.
