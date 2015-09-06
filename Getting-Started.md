@@ -3,7 +3,7 @@
    - Follow the instructions [here](https://gorails.com/setup/osx/10.10-yosemite) to set up Homebrew, Ruby, and Rails if you don't already have these. Skip the instructions for Git and don't go past the Rails section to start setting up databases or creating a new app.
    - If you have the GitHub desktop app, go to the main repo for this project [here] (https://github.com/CatherineWong/BacklineTNT) and clone this project in your desktop.
    - Change into the backlinetnt directory (inside the main BacklineTNT folder) from the command line.  
-   - Run "bundle update" and "bundle install" again: we can run this whenever we make changes to the Gemfile (which manages the imported libraries)
+   - Run ``bundle update`` and ``bundle install`` again: we can run this whenever we make changes to the Gemfile (which manages the imported libraries)
 
 ### Running the app:
 - In the command line, from the BacklineTNT/backlinetnt directory, you can run "rails server", and then go to "http://localhost:3000/" and see the application page.
