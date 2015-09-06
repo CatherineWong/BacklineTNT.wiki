@@ -1,4 +1,4 @@
 Welcome to the BacklineTNT wiki!
 
 Some helpful pages: 
-- Setting up the build environment
+- [Getting Started](https://github.com/CatherineWong/BacklineTNT/wiki/Getting-Started)
